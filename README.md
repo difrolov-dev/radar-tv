@@ -2,7 +2,7 @@
 
 Альтернативный домашний экран для Android TV. Без аккаунта, рекламы внутри лаунчера и перепрошивки. Разработано и впервые проверено на **Haier 55 Smart TV S4 с Android TV 14**. Для других телевизоров это открытая бета, а не гарантия совместимости.
 
-[Скачать APK открытой беты](https://github.com/difrolov-dev/radar-tv/releases/tag/v1.0.0-rc.2) · [Сообщить, как работает на вашем ТВ](https://github.com/difrolov-dev/radar-tv/issues/new/choose) · [Конфиденциальность](PRIVACY.md)
+[Скачать APK открытой беты](https://github.com/difrolov-dev/radar-tv/releases/tag/v1.0.0-rc.2) · [Сообщить, как работает на вашем ТВ](https://github.com/difrolov-dev/radar-tv/issues/new/choose) · [Совместимость](COMPATIBILITY.md) · [Обсуждение беты](https://github.com/difrolov-dev/radar-tv/discussions/1) · [Конфиденциальность](PRIVACY.md)
 
 ![Главный экран «Радар ТВ» на Haier](screenshots/home.jpg)
 
